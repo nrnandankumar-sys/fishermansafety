@@ -1,0 +1,148 @@
+body{
+    background-image: url(alert.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+.logo{
+    width: 100px;
+}
+header{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 40px;
+    background-color: rgba(71, 107, 110, 0.511);
+    height: auto;
+}
+nav{
+    display: flex;     
+    gap: 25px;
+}
+nav,a{
+   display: inline-block;
+    padding: 10px 18px;
+    color: rgb(247, 102, 6);
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+a:hover{
+    background: rgb(246, 75, 8);
+    color: white;    
+}
+.container{
+
+    padding:40px;
+    
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+/* Search */
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:40px;
+
+}
+
+.search-box input{
+
+    width:300px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+}
+
+.search-box button{
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+/* Alert Card */
+
+.alert-card{
+
+    background:#0d2b3f;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    margin-bottom:40px;
+    animation:blink 1s infinite;
+    color:white;
+}
+
+@keyframes blink{
+
+50%{
+
+    opacity:.7;
+
+}
+
+}
+
+/* Details */
+
+.details{
+
+    margin-top:30px;
+
+    display:flex;
+    flex-wrap:wrap;
+
+    gap:20px;
+    justify-content:center;
+    align-content: center;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.1);
+
+    backdrop-filter:blur(10px);
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+.card p{
+
+    font-size:22px;
+
+}

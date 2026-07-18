@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin_dashboard.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h2>🚨 Emergency Alerts Dashboard</h2>
+
+        <button class="logout-btn" onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Phone</th>
+
+                <th>Location</th>
+
+                <th>Latitude</th>
+
+                <th>Longitude</th>
+
+                <th>Time</th>
+
+                <th>Status</th>
+
+                <th>Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="table">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script type="module" src="admin_dashboard.js"></script>
+
+</body>
+
+</html>
